@@ -1,0 +1,21 @@
+/* Estilos generales */
+body {
+  background-color: #f0f0f0;
+  font-family: Arial, sans-serif;
+}
+
+/* Caja con padding destacado */
+.caja-padding {
+  background-color: lightblue;       /* Color del contenido */
+  border: 4px solid navy;            /* Borde visible */
+  padding: 40px;                     /* Espacio interno */
+  margin: 20px;                      /* Espacio externo */
+}
+
+/* Caja con margin destacado */
+.caja-margin {
+  background-color: lightgreen;      /* Color del contenido */
+  border: 4px dashed darkgreen;      /* Borde visible */
+  padding: 10px;                     /* Espacio interno reducido */
+  margin: 60px;                      /* Espacio externo grande */
+}
